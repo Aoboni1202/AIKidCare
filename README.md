@@ -70,7 +70,7 @@ The main goal of AI KidCare is to:
 
 ### Artificial Intelligence
 - Python (Model Training)  
-- TensorFlow / Keras  
+- TensorFlow
 - TensorFlow Lite (TFLite) for mobile deployment  
 
 ---
